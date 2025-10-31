@@ -1,0 +1,21 @@
+/* Write your CSS code here */
+.login-logo {
+  height: 200px;
+  width: 400px;
+}
+.login-container {
+  display: flex;
+  flex-direction: row;
+
+  justify-content: space-around;
+}
+.login-form-logo {
+  height: 50px;
+  width: 150px;
+}
+.username-input {
+  box-shadow: 0px 4px 16px 0px;
+  cursor: pointer;
+  border: 0px;
+  outline: none;
+}
